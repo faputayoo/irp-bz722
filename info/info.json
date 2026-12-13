@@ -1,0 +1,15 @@
+{
+    "username": "bz722",
+    "code": "M-PABR-109",
+    "title": "PEPT-PCA: A machine learning method for Positron Emission Particle Tracking based on Principal Component Analysis",
+    "s1": {
+        "name": "Pablo Brito-Parada",
+        "email": "p.brito-parada@imperial.ac.uk",
+        "affiliation": "Department of Earth Science and Engineering, Imperial College London"
+    },
+    "s2": {
+        "name": "Rayhaan Perin",
+        "email": "rayhaanperin1@gmail.com",
+        "affiliation": "UCT"
+    }
+}

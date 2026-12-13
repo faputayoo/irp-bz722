@@ -1,0 +1,9 @@
+nbconvert==7.6.0
+numpy 
+pymc3==3.11.5
+pandas
+scipy
+pept
+matplotlib
+scikit-learn
+scikit-optimize

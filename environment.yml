@@ -1,0 +1,15 @@
+name: irp
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip
+  - nbconvert=7.6.0
+  - numpy
+  - pymc3
+  - pandas
+  - scipy
+  - pept
+  - matplotlib
+  - scikit-learn
